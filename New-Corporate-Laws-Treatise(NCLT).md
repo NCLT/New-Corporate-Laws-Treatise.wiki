@@ -1,6 +1,6 @@
 The NCLT provides complete coverage of the Companies Act 2013, Companies Act 1956 and related rules, notifications, circulars, orders, forms etc.
 
-All the provisions of the new  are available on NCLT.in
+All the provisions of the new [Companies Act 2013](http://www.nclt.in) are available on NCLT.in
 
 For provisions related to Official Liquidator just log on to NCLT.in
 Director Identification Number or DIN is mandatory for every individual who wants to be appointed as the Director in any Company. Know your DIN compliance on NCLT.in
